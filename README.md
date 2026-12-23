@@ -35,6 +35,21 @@ from pixel-perfect interfaces to the APIs, databases and automations behind them
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🏫 [University Instructor: Campus App + Admin Dashboard](https://github.com/Talimul212/Challenge-Arena)
+My biggest project: a complete campus platform for Bandarban University. Students use a **mobile app** (also packaged as an Android app), and admins, staff and teachers run everything from a **web dashboard**.
+
+- 📱 **Student app:** class routine with "now / up next", exam schedules, courses and results, CGPA calculator and analyzer, newsfeed with polls, reactions and threaded comments, notices and events, gallery, blood bank, buy & sell and a tuition board
+- 💬 **Real time:** private and class group chat, plus instant notifications, over Socket.IO
+- 🛡️ **Dashboard:** role-based access with 15 per-person permissions, login lock after wrong passwords, activity log, marks entry and a media library (Cloudinary → ImgBB → MongoDB fallback)
+- ⚙️ **Backend:** REST API with JWT auth, input validation and flood limits, deployed on Vercel
+
+`React` `Vite` `Redux Toolkit` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT` · [**Student app ↗**](https://university-instructor-app.vercel.app) · [**Dashboard ↗**](https://university-instructor-dashboard.vercel.app/login)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📊 [Daily Ads Dashboard + WhatsApp Reporting](https://github.com/Talimul212/Daily-Ads-Results-Dashboard-Automatic-WhatsApp-Reporting)
