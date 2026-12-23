@@ -131,14 +131,18 @@ Caching experiments with Redis to speed up API responses.
 ## 📈 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Talimul212&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Talimul212&theme=tokyonight" alt="Most used languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Talimul212&theme=tokyonight" alt="Contributions in the last year" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Talimul212&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Talimul212&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Talimul212&theme=tokyonight" alt="Top languages by commit" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Talimul212&theme=tokyonight" alt="Contribution details" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Talimul212&theme=tokyonight" alt="Repos per language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Talimul212&theme=tokyonight&utcOffset=6" alt="When I commit (Bangladesh time)" />
+</p>
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=Talimul212&theme=tokyonight&hide_border=true&card_width=840&card_height=200" alt="GitHub streak" />
 </p>
 
 ---
